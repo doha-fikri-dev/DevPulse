@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevPulse – Developer &amp; Tech Trends Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="logo" href="#dashboard">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h4l3-8 5 16 3-8h5"/></svg>DevPulse
+    </a>
+    <nav aria-label="Main">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#trending">Trending</a>
+      <a href="#developers">Developers</a>
+      <a href="#news">News</a>
+      <a href="#favorites">Favorites <span id="favCount">0</span></a>
+    </nav>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <form id="searchForm" role="search">
+        <input id="searchInput" type="search" aria-label="Search">
+        <button class="btn primary">Search</button>
+      </form>
+      <button id="refreshBtn" class="btn">Refresh</button>
+      <button id="themeBtn" class="btn"></button>
+    </header>
+    <h1 id="title"></h1>
+    <p id="subtitle" class="muted"></p>
+    <div id="view" aria-live="polite"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
